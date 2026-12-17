@@ -1,0 +1,11 @@
+# Security headers — NOT applied by GitHub Pages (which ignores this file).
+# Used automatically if the site is moved to Cloudflare Pages or Netlify;
+# the same values can be set via a Cloudflare Transform Rule in front of Pages.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; form-action https://formspree.io; base-uri 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
